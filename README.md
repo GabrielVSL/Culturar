@@ -62,6 +62,6 @@ Siga os passos abaixo para utilizar o **Culturar** em sua máquina local:
 - Acesse diferentes seções do sistema, como o feed de eventos.
 - Faça login e crie um evento novo na plataforma!
 
-Caso encontre problemas ou tenha dúvidas, não hesite em abrir uma **issue** no repositório GitHub.
+Caso encontre problemas ou tenha dúvidas, não hesite em abrir uma **issue** no repositório GitHub
 
 --- 
